@@ -1,0 +1,6 @@
+BasedOnStyle: Google
+SortIncludes: true
+IncludeBlocks: Regroup
+SortUsingDeclarations: true
+IndentWidth: 2
+TabWidth: 2
